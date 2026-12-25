@@ -1,8 +1,6 @@
 import { BeiAnGongAn } from '@/components/BeiAnGongAn'
 import CopyRightDate from '@/components/CopyRightDate'
-import PoweredBy from '@/components/PoweredBy'
 import { siteConfig } from '@/lib/config'
-import SocialButton from './SocialButton'
 /**
  * 页脚
  * @returns
@@ -15,18 +13,6 @@ const Footer = () => {
     siteConfig('MUSIC_PLAYER') && siteConfig('MUSIC_PLAYER_VISIBLE')
   return (
     <footer className='relative flex-shrink-0 bg-[var(--heo-color-card)] dark:bg-[var(--heo-color-bg-dark)] justify-center text-center m-auto w-full leading-6  text-gray-600 dark:text-gray-100 text-sm'>
-      {/* 颜色过度区 */}
-      <div
-        id='color-transition'
-        className='h-32 bg-gradient-to-b from-[var(--heo-color-bg)] to-[var(--heo-color-card)] dark:bg-[var(--heo-color-bg-dark)] dark:from-inherit dark:to-inherit'
-      />
-
-      {/* 社交按钮 */}
-      <div className='w-full h-24'>
-        <SocialButton />
-      </div>
-
-      <br />
 
       {/* 底部页面信息 */}
       <div
@@ -36,7 +22,6 @@ const Footer = () => {
         }`}
       >
         <div id='footer-bottom-left' className='text-center lg:text-start'>
-          <PoweredBy />
           <div className='flex gap-x-1'>
             <CopyRightDate />
             <a
