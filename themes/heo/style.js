@@ -53,9 +53,9 @@ const Style = () => {
         --heo-color-text: var(--heo-color-text-light);
         --heo-color-text-secondary: var(--heo-color-text-secondary-light);
         background:
-          radial-gradient(ellipse at 92% 8%, rgba(203,177,255,.45), transparent 58%),
-          radial-gradient(ellipse at 8% 95%, rgba(99,205,217,.35), transparent 52%),
-          linear-gradient(150deg,#a8c7fe,#deedfe 55%,#cfe6ff);
+          radial-gradient(ellipse at 92% 8%, rgba(203,177,255,.22), transparent 58%),
+          radial-gradient(ellipse at 8% 95%, rgba(99,205,217,.18), transparent 52%),
+          linear-gradient(150deg,#d6e6fe,#eef5ff 55%,#e2efff);
         background-attachment: fixed;
         color: var(--heo-color-text);
       }
@@ -199,7 +199,8 @@ const Style = () => {
       }
 
       ${themeConsoleStyle('heo', CONFIG)}
-  `}</style>
+        .glassmorphism { backdrop-filter: blur(3px) !important; -webkit-backdrop-filter: blur(3px) !important; background: rgba(16,44,86,.18) !important; }
+    `}</style>
   )
 }
 
