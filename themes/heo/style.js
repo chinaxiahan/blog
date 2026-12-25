@@ -52,7 +52,11 @@ const Style = () => {
         --heo-color-text-secondary-dark: #d1d5db;
         --heo-color-text: var(--heo-color-text-light);
         --heo-color-text-secondary: var(--heo-color-text-secondary-light);
-        background-color: var(--heo-color-bg);
+        background:
+          radial-gradient(ellipse at 92% 8%, rgba(203,177,255,.45), transparent 58%),
+          radial-gradient(ellipse at 8% 95%, rgba(99,205,217,.35), transparent 52%),
+          linear-gradient(150deg,#a8c7fe,#deedfe 55%,#cfe6ff);
+        background-attachment: fixed;
         color: var(--heo-color-text);
       }
 
